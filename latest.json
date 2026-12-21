@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-19",
-  "btc_close": 47046.84,
+  "date": "2026-12-20",
+  "btc_close": 46406.33,
   "vix": 17.39,
   "move": 87.04,
   "dxy": 106.29,
   "dgs10": 4.979,
   "oas_hy": 3.71,
   "nfci": -0.433,
-  "mvrv": 0.9458,
-  "rsi_14": 37.86,
-  "btc_100dma": 71054.24,
-  "btc_spy_corr120": 0.4428,
+  "mvrv": 0.9302,
+  "rsi_14": 36.59,
+  "btc_100dma": 70746.57,
+  "btc_spy_corr120": 0.4429,
   "phase": "RECOVERY",
   "cycle": 4,
-  "days_since_halving": 973,
-  "fear_greed": 12.0,
+  "days_since_halving": 974,
+  "fear_greed": 13.0,
   "gold": 3677.9,
   "spy": 727.39,
   "usd_krw": 1338.8,
-  "nupl": -0.0573,
-  "hashrate": 890407009.0,
-  "generated_at": "2026-12-20T11:15:29.633526+00:00",
+  "nupl": -0.0751,
+  "hashrate": 910491374.0,
+  "generated_at": "2026-12-21T13:37:47.301284+00:00",
   "engine": "SOLIDUS_v3.2.0_HALVING_CONVICTION",
   "fetcher_version": "2.0.0",
   "onchain_status": {
@@ -29,46 +29,46 @@
     "columns": {
       "CapMVRVCur": {
         "source": "cm_api",
-        "latest": "2026-12-19"
+        "latest": "2026-12-20"
       },
       "CapMrktCurUSD": {
         "source": "cm_api",
-        "latest": "2026-12-19"
+        "latest": "2026-12-20"
       },
       "AdrActCnt": {
         "source": "cm_api",
-        "latest": "2026-12-19"
+        "latest": "2026-12-20"
       },
       "AdrBalCnt": {
         "source": "cm_api",
-        "latest": "2026-12-19"
+        "latest": "2026-12-20"
       },
       "HashRate": {
         "source": "cm_api",
-        "latest": "2026-12-19"
+        "latest": "2026-12-20"
       },
       "TxCnt": {
         "source": "cm_api",
-        "latest": "2026-12-19"
+        "latest": "2026-12-20"
       },
       "SplyCur": {
         "source": "cm_api",
-        "latest": "2026-12-19"
+        "latest": "2026-12-20"
       },
       "FlowInExUSD": {
         "source": "cm_api",
-        "latest": "2026-12-19"
+        "latest": "2026-12-20"
       },
       "FlowOutExUSD": {
         "source": "cm_api",
-        "latest": "2026-12-19"
+        "latest": "2026-12-20"
       }
     },
     "errors": []
   },
   "data_health": {
     "gate_version": "1.0.0",
-    "checked_at": "2026-12-20T11:15:38.858093+00:00",
+    "checked_at": "2026-12-21T13:37:58.332294+00:00",
     "status": "OK",
     "critical": [],
     "warn": [],
@@ -82,8 +82,8 @@
         "note": "전 구간 미수집"
       }
     ],
-    "last_date": "2026-12-19",
+    "last_date": "2026-12-20",
     "lag_days": 1,
-    "rows": 4006
+    "rows": 4007
   }
 }
