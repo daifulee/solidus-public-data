@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-23",
-  "btc_close": 46998.79,
-  "vix": 15.68,
-  "move": 85.05,
-  "dxy": 106.37,
+  "date": "2026-12-24",
+  "btc_close": 49187.5,
+  "vix": 14.82,
+  "move": 82.73,
+  "dxy": 106.06,
   "dgs10": 5.028,
   "oas_hy": 3.58,
   "nfci": -0.438,
-  "mvrv": 0.9505,
-  "rsi_14": 41.3,
-  "btc_100dma": 69823.51,
-  "btc_spy_corr120": 0.4153,
+  "mvrv": 0.9953,
+  "rsi_14": 47.41,
+  "btc_100dma": 69559.26,
+  "btc_spy_corr120": 0.4204,
   "phase": "RECOVERY",
   "cycle": 4,
-  "days_since_halving": 977,
-  "fear_greed": 10.0,
-  "gold": 3618.6,
-  "spy": 734.44,
-  "usd_krw": 1336.33,
-  "nupl": -0.052,
-  "hashrate": 783290377.0,
-  "generated_at": "2026-12-24T12:51:26.482244+00:00",
+  "days_since_halving": 978,
+  "fear_greed": 13.0,
+  "gold": 3646.7,
+  "spy": 740.23,
+  "usd_krw": 1336.25,
+  "nupl": -0.0047,
+  "hashrate": 836848698.0,
+  "generated_at": "2026-12-25T12:42:19.750964+00:00",
   "engine": "SOLIDUS_v3.2.0_HALVING_CONVICTION",
   "fetcher_version": "2.0.0",
   "onchain_status": {
@@ -29,49 +29,58 @@
     "columns": {
       "CapMVRVCur": {
         "source": "cm_api",
-        "latest": "2026-12-23"
+        "latest": "2026-12-24"
       },
       "CapMrktCurUSD": {
         "source": "cm_api",
-        "latest": "2026-12-23"
+        "latest": "2026-12-24"
       },
       "AdrActCnt": {
         "source": "cm_api",
-        "latest": "2026-12-23"
+        "latest": "2026-12-24"
       },
       "AdrBalCnt": {
         "source": "cm_api",
-        "latest": "2026-12-23"
+        "latest": "2026-12-24"
       },
       "HashRate": {
         "source": "cm_api",
-        "latest": "2026-12-23"
+        "latest": "2026-12-24"
       },
       "TxCnt": {
         "source": "cm_api",
-        "latest": "2026-12-23"
+        "latest": "2026-12-24"
       },
       "SplyCur": {
         "source": "cm_api",
-        "latest": "2026-12-23"
+        "latest": "2026-12-24"
       },
       "FlowInExUSD": {
         "source": "cm_api",
-        "latest": "2026-12-23"
+        "latest": "2026-12-24"
       },
       "FlowOutExUSD": {
         "source": "cm_api",
-        "latest": "2026-12-23"
+        "latest": "2026-12-24"
       }
     },
     "errors": []
   },
   "data_health": {
     "gate_version": "1.0.0",
-    "checked_at": "2026-12-24T12:51:34.013172+00:00",
-    "status": "OK",
+    "checked_at": "2026-12-25T12:42:28.509335+00:00",
+    "status": "WARN",
     "critical": [],
-    "warn": [],
+    "warn": [
+      {
+        "column": "WTREGEN",
+        "run_days": 9,
+        "limit": 8,
+        "frozen_since": "2026-12-16",
+        "value": 849676.0,
+        "check": "frozen"
+      }
+    ],
     "info": [
       {
         "column": "ICSA",
@@ -82,8 +91,8 @@
         "note": "전 구간 미수집"
       }
     ],
-    "last_date": "2026-12-23",
+    "last_date": "2026-12-24",
     "lag_days": 1,
-    "rows": 4010
+    "rows": 4011
   }
 }
