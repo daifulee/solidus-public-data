@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-28",
-  "btc_close": 48965.03,
-  "vix": 15.43,
-  "move": 88.69,
-  "dxy": 106.4,
-  "dgs10": 5.036,
-  "oas_hy": 3.53,
+  "date": "2026-12-29",
+  "btc_close": 48033.08,
+  "vix": 15.55,
+  "move": 89.14,
+  "dxy": 106.81,
+  "dgs10": 5.064,
+  "oas_hy": 3.52,
   "nfci": -0.438,
-  "mvrv": 0.9921,
-  "rsi_14": 46.81,
-  "btc_100dma": 68385.93,
-  "btc_spy_corr120": 0.4179,
+  "mvrv": 0.9746,
+  "rsi_14": 44.19,
+  "btc_100dma": 68054.83,
+  "btc_spy_corr120": 0.4202,
   "phase": "RECOVERY",
   "cycle": 4,
-  "days_since_halving": 982,
-  "fear_greed": 13.0,
-  "gold": 3603.1,
-  "spy": 738.58,
-  "usd_krw": 1333.25,
-  "nupl": -0.008,
-  "hashrate": 1076753778.0,
-  "generated_at": "2026-12-29T14:02:57.793888+00:00",
+  "days_since_halving": 983,
+  "fear_greed": 12.0,
+  "gold": 3564.2,
+  "spy": 736.27,
+  "usd_krw": 1337.14,
+  "nupl": -0.026,
+  "hashrate": 906740023.0,
+  "generated_at": "2026-12-30T13:14:27.561311+00:00",
   "engine": "SOLIDUS_v3.2.0_HALVING_CONVICTION",
   "fetcher_version": "2.0.0",
   "onchain_status": {
@@ -29,46 +29,46 @@
     "columns": {
       "CapMVRVCur": {
         "source": "cm_api",
-        "latest": "2026-12-28"
+        "latest": "2026-12-29"
       },
       "CapMrktCurUSD": {
         "source": "cm_api",
-        "latest": "2026-12-28"
+        "latest": "2026-12-29"
       },
       "AdrActCnt": {
         "source": "cm_api",
-        "latest": "2026-12-28"
+        "latest": "2026-12-29"
       },
       "AdrBalCnt": {
         "source": "cm_api",
-        "latest": "2026-12-28"
+        "latest": "2026-12-29"
       },
       "HashRate": {
         "source": "cm_api",
-        "latest": "2026-12-28"
+        "latest": "2026-12-29"
       },
       "TxCnt": {
         "source": "cm_api",
-        "latest": "2026-12-28"
+        "latest": "2026-12-29"
       },
       "SplyCur": {
         "source": "cm_api",
-        "latest": "2026-12-28"
+        "latest": "2026-12-29"
       },
       "FlowInExUSD": {
         "source": "cm_api",
-        "latest": "2026-12-28"
+        "latest": "2026-12-29"
       },
       "FlowOutExUSD": {
         "source": "cm_api",
-        "latest": "2026-12-28"
+        "latest": "2026-12-29"
       }
     },
     "errors": []
   },
   "data_health": {
     "gate_version": "1.0.0",
-    "checked_at": "2026-12-29T14:03:07.267329+00:00",
+    "checked_at": "2026-12-30T13:14:36.150527+00:00",
     "status": "OK",
     "critical": [],
     "warn": [],
@@ -82,8 +82,8 @@
         "note": "전 구간 미수집"
       }
     ],
-    "last_date": "2026-12-28",
+    "last_date": "2026-12-29",
     "lag_days": 1,
-    "rows": 4015
+    "rows": 4016
   }
 }
